@@ -17,6 +17,10 @@
   <em>Built for NTPC-NVVN · Covers 28 States & 5 Union Territories · Sub-3% MAPE Accuracy · 15-Minute Resolution</em>
 </p>
 
+<p align="center">
+  <a href="https://ntpc-nvvn-demand-predictor.onrender.com/"><strong>🚀 Live Application</strong></a>
+</p>
+
 ---
 
 ## 🎯 Overview
